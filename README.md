@@ -1,37 +1,74 @@
-### Hi, I'm Jakson Pascoal 👋
+# Jakson Pascoal
 
-**Data Scientist | Python · SQL · Machine Learning**
+### Ciência de Dados aplicada a operações industriais, materiais e decisões de negócio
 
-> *"Transformo dados em decisões."*
+Uno experiência prática em **materiais, MRO, PDM/BOM, estoque, suprimentos e ativos** a **Python, SQL, Machine Learning, estatística e visualização de dados**.
 
----
+Meu foco é transformar problemas operacionais reais em produtos analíticos interpretáveis, reproduzíveis e úteis para decisão. O diferencial está no encontro entre domínio industrial, rigor quantitativo e pensamento crítico.
 
-## 🧰 Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jakson%20Pascoal-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/jakson-pascoal)
+[![GitHub](https://img.shields.io/badge/GitHub-Jk--Pascoal-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Jk-Pascoal)
 
 ---
 
-## 🚀 Projetos em Destaque
+## Projetos em destaque
 
-| Projeto | Descrição | Stack |
-|---------|-----------|-------|
-| [🌳 sinop-agro-gis](https://github.com/Jk-Pascoal/sinop-agro-gis) | Análise temporal (2000-2024) de uso do solo com QGIS e Python | Python · GeoPandas · Plotly |
-| [🔍 adventureworks-sql](https://github.com/Jk-Pascoal/adventureworks-sql) | SQL avançado + análise RFM de clientes para marketplace | SQL · Python · Pandas |
-| [🏗️ obra-forecast](https://github.com/Jk-Pascoal/obra-forecast) | ML forecasting com deploy Streamlit para construção civil | Python · XGBoost · Streamlit |
-| [🧪 ab-testing-ecommerce](https://github.com/Jk-Pascoal/ab-testing-ecommerce) | Framework de Testes A/B com rigor estatístico para e-commerce | Python · SciPy · Statsmodels |
-| [📈 financeiro-plotly](https://github.com/Jk-Pascoal/financeiro-plotly) | Dashboard interativo de KPIs financeiros | Python · Plotly · Pandas |
+| Projeto | Problema e contribuição | Tecnologias |
+|---|---|---|
+| [BOM Criticidade](https://github.com/Jk-Pascoal/bom-criticidade) | Score multicritério interpretável para priorização de materiais MRO, risco de ruptura e decisões de estoque | Python, Pandas, JavaScript, análise multicritério |
+| [Sinop Agro-GIS](https://github.com/Jk-Pascoal/sinop-agro-gis) | Análise territorial de uso do solo entre 2000 e 2024, integrando dados geoespaciais, agricultura e logística | GeoPandas, QGIS, Plotly, Folium |
+| [Follow-up Industrial](https://github.com/Jk-Pascoal/followup-industrial) | Dashboard para acompanhamento de pedidos, atrasos, criticidade, fornecedores e risco operacional | Python, Streamlit, Pandas |
+| [PDM Material Standardizer](https://github.com/Jk-Pascoal/pdm-material-standardizer) | Aplicação para padronização e validação de descrições técnicas de materiais | FastAPI, React, TypeScript, NLP |
+| [Agritech Optimization](https://github.com/Jk-Pascoal/agritech-optimization) | Modelagem da aplicação de nitrogênio com comparação entre regressão linear e Random Forest | Python, Scikit-learn, Pandas |
+| [Titanic — Machine Learning](https://github.com/Jk-Pascoal/projeto-titanic) | Classificação binária com preparação de dados, feature engineering e comparação de modelos | Python, Scikit-learn, Jupyter |
 
 ---
 
-## 📊 Linguagens & Ferramentas
+## Competências
 
-| Área | Ferramentas |
-|------|-------------|
+| Área | Ferramentas e conhecimentos |
+|---|---|
+| **Dados e programação** | Python, SQL, Pandas, NumPy, Jupyter, Git |
+| **Machine Learning** | Scikit-learn, regressão, classificação, séries temporais, avaliação de modelos |
+| **Visualização e produtos** | Power BI, Plotly, Streamlit, Matplotlib, Seaborn |
+| **Engenharia e governança** | PDM, BOM, MRO, qualidade de dados, classificação ABC, criticidade e estoque |
+| **Dados geoespaciais** | GeoPandas, QGIS, Folium, Shapely |
+| **Ambientes corporativos** | SAP, Oracle, SQL Server, indicadores e análise operacional |
+
+---
+
+## Como desenvolvo uma análise
+
+```text
+Problema de negócio
+        ↓
+Coleta e qualidade dos dados
+        ↓
+Análise exploratória e hipóteses
+        ↓
+Modelo ou regra de decisão
+        ↓
+Validação, limitações e interpretação
+        ↓
+Dashboard, aplicação ou recomendação
+```
+
+Não trato uma métrica isolada como verdade absoluta. Resultados precisam de contexto, baseline, evidência reproduzível e uma pergunta de negócio claramente formulada.
+
+---
+
+## Em desenvolvimento
+
+- Evolução do portfólio para projetos end-to-end e reproduzíveis
+- Aplicações de IA generativa e sistemas multiagentes
+- Forecasting, otimização e análise preditiva para operações industriais
+- Integração entre Ciência de Dados, filosofia e comunicação do conhecimento
+
+---
+
+## Contato
+
+- **LinkedIn:** [Jakson Pascoal](https://linkedin.com/in/jakson-pascoal)
+- **GitHub:** [Jk-Pascoal](https://github.com/Jk-Pascoal)
+
+> Dados não falam sozinhos. Entre o dado e a decisão existe um modelo — e todo modelo precisa prestar contas à realidade.
