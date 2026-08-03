@@ -15,12 +15,12 @@ Meu foco é transformar problemas operacionais reais em produtos analíticos int
 
 | Projeto | Problema e contribuição | Tecnologias |
 |---|---|---|
+| [Agent Lab Pascoal](https://github.com/Jk-Pascoal/agent-lab-pascoal) | Laboratório em evolução de engenharia de agentes aplicado à governança PDM/BOM, com baseline determinístico, métricas de erro, TDD e contratos estruturados | Python, Pydantic, unittest, Git |
 | [BOM Criticidade](https://github.com/Jk-Pascoal/bom-criticidade) | Score multicritério interpretável para priorização de materiais MRO, risco de ruptura e decisões de estoque | Python, Pandas, JavaScript, análise multicritério |
-| [Sinop Agro-GIS](https://github.com/Jk-Pascoal/sinop-agro-gis) | Análise territorial de uso do solo entre 2000 e 2024, integrando dados geoespaciais, agricultura e logística | GeoPandas, QGIS, Plotly, Folium |
-| [Follow-up Industrial](https://github.com/Jk-Pascoal/followup-industrial) | Dashboard para acompanhamento de pedidos, atrasos, criticidade, fornecedores e risco operacional | Python, Streamlit, Pandas |
 | [PDM Material Standardizer](https://github.com/Jk-Pascoal/pdm-material-standardizer) | Aplicação para padronização e validação de descrições técnicas de materiais | FastAPI, React, TypeScript, NLP |
+| [Follow-up Industrial](https://github.com/Jk-Pascoal/followup-industrial) | Dashboard para acompanhamento de pedidos, atrasos, criticidade, fornecedores e risco operacional | Python, Streamlit, Pandas |
+| [Sinop Agro-GIS](https://github.com/Jk-Pascoal/sinop-agro-gis) | Análise territorial de uso do solo entre 2000 e 2024, integrando dados geoespaciais, agricultura e logística | GeoPandas, QGIS, Plotly, Folium |
 | [Agritech Optimization](https://github.com/Jk-Pascoal/agritech-optimization) | Modelagem da aplicação de nitrogênio com comparação entre regressão linear e Random Forest | Python, Scikit-learn, Pandas |
-| [Titanic — Machine Learning](https://github.com/Jk-Pascoal/projeto-titanic) | Classificação binária com preparação de dados, feature engineering e comparação de modelos | Python, Scikit-learn, Jupyter |
 
 ---
 
