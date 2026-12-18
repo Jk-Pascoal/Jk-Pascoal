@@ -1,10 +1,12 @@
 # Jakson Pascoal
 
-### Ciência de Dados aplicada a operações industriais, materiais e decisões de negócio
+### Governança de dados de materiais, IA verificável e Ciência de Dados industrial
 
 Uno experiência prática em **materiais, MRO, PDM/BOM, estoque, suprimentos e ativos** a **Python, SQL, Machine Learning, estatística e visualização de dados**.
 
-Meu foco é transformar problemas operacionais reais em produtos analíticos interpretáveis, reproduzíveis e úteis para decisão. O diferencial está no encontro entre domínio industrial, rigor quantitativo e pensamento crítico.
+Meu foco é transformar problemas operacionais reais em produtos analíticos interpretáveis, reproduzíveis e úteis para decisão, combinando domínio industrial, rigor quantitativo e pensamento crítico.
+
+Conheça também minha [plataforma de soluções industriais](https://www.jaksonpascoal.com.br/).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jakson%20Pascoal-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/jakson-pascoal)
 [![GitHub](https://img.shields.io/badge/GitHub-Jk--Pascoal-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Jk-Pascoal)
@@ -15,14 +17,16 @@ Meu foco é transformar problemas operacionais reais em produtos analíticos int
 
 | Projeto | Problema e contribuição | Tecnologias |
 |---|---|---|
-| [Agent Lab Pascoal](https://github.com/Jk-Pascoal/agent-lab-pascoal) | Laboratório em evolução de engenharia de agentes aplicado à governança PDM/BOM, com baseline determinístico, métricas de erro, TDD e contratos estruturados | Python, Pydantic, unittest, Git |
 | [BOM Criticidade](https://github.com/Jk-Pascoal/bom-criticidade) | Score multicritério interpretável para priorização de materiais MRO, risco de ruptura e decisões de estoque | Python, Pandas, JavaScript, análise multicritério |
-| [PDM Material Standardizer](https://github.com/Jk-Pascoal/pdm-material-standardizer) | Aplicação para padronização e validação de descrições técnicas de materiais | FastAPI, React, TypeScript, NLP |
+| [Pascoal Data — vitrine pública](https://github.com/Jk-Pascoal/pascoal-data-showcase) | Governança de dados mestres de materiais: evidências, qualidade cadastral e decisão humana. Demonstração didática independente; núcleo proprietário privado. | Python, qualidade de dados, testes, governança |
+| [Oráculo de Dados](https://github.com/Jk-Pascoal/oraculo-dados) | Pipeline multiagente com crítica de vieses, análise e relatório; testes e CI | Python, Pandas, Streamlit, pytest |
 | [Follow-up Industrial](https://github.com/Jk-Pascoal/followup-industrial) | Dashboard para acompanhamento de pedidos, atrasos, criticidade, fornecedores e risco operacional | Python, Streamlit, Pandas |
 | [Sinop Agro-GIS](https://github.com/Jk-Pascoal/sinop-agro-gis) | Análise territorial de uso do solo entre 2000 e 2024, integrando dados geoespaciais, agricultura e logística | GeoPandas, QGIS, Plotly, Folium |
 | [Agritech Optimization](https://github.com/Jk-Pascoal/agritech-optimization) | Modelagem da aplicação de nitrogênio com comparação entre regressão linear e Random Forest | Python, Scikit-learn, Pandas |
 
 ---
+
+**Projetos complementares:** [SQL/AdventureWorks](https://github.com/Jk-Pascoal/adventureworks-sql) · [Forecasting de obras](https://github.com/Jk-Pascoal/obra-forecast) · [PDM Material Standardizer (protótipo experimental)](https://github.com/Jk-Pascoal/pdm-material-standardizer).
 
 ## Competências
 
@@ -33,7 +37,7 @@ Meu foco é transformar problemas operacionais reais em produtos analíticos int
 | **Visualização e produtos** | Power BI, Plotly, Streamlit, Matplotlib, Seaborn |
 | **Engenharia e governança** | PDM, BOM, MRO, qualidade de dados, classificação ABC, criticidade e estoque |
 | **Dados geoespaciais** | GeoPandas, QGIS, Folium, Shapely |
-| **Ambientes corporativos** | SAP, Oracle, SQL Server, indicadores e análise operacional |
+| **Experiência profissional** | SAP, Oracle, SQL Server, indicadores e análise operacional (experiência corporativa; não implica integração demonstrada nos projetos públicos) |
 
 ---
 
@@ -69,6 +73,7 @@ Não trato uma métrica isolada como verdade absoluta. Resultados precisam de co
 ## Contato
 
 - **LinkedIn:** [Jakson Pascoal](https://linkedin.com/in/jakson-pascoal)
+- **Portfólio:** [jaksonpascoal.com.br](https://www.jaksonpascoal.com.br/)
 - **GitHub:** [Jk-Pascoal](https://github.com/Jk-Pascoal)
 
 > Dados não falam sozinhos. Entre o dado e a decisão existe um modelo — e todo modelo precisa prestar contas à realidade.
