@@ -17,8 +17,8 @@ Conheça também minha [plataforma de soluções industriais](https://www.jakson
 
 | Projeto | Problema e contribuição | Tecnologias |
 |---|---|---|
+| [Pascoal Data — vitrine pública](https://github.com/Jk-Pascoal/pascoal-data-showcase) | Governança de dados mestres de materiais: [laboratório interativo](https://pascoal-data-showcase.vercel.app) e [benchmark independente com 1.596 registros históricos do CATMAT](https://github.com/Jk-Pascoal/pascoal-data-showcase/tree/main/case_catmat). Núcleo proprietário privado. | Python, Scikit-learn, JavaScript, testes e governança |
 | [BOM Criticidade](https://github.com/Jk-Pascoal/bom-criticidade) | Score multicritério interpretável para priorização de materiais MRO, risco de ruptura e decisões de estoque | Python, Pandas, JavaScript, análise multicritério |
-| [Pascoal Data — vitrine pública](https://github.com/Jk-Pascoal/pascoal-data-showcase) | Governança de dados mestres de materiais: evidências, qualidade cadastral e decisão humana. Demonstração didática independente; núcleo proprietário privado. | Python, qualidade de dados, testes, governança |
 | [Oráculo de Dados](https://github.com/Jk-Pascoal/oraculo-dados) | Pipeline multiagente com crítica de vieses, análise e relatório; testes e CI | Python, Pandas, Streamlit, pytest |
 | [Follow-up Industrial](https://github.com/Jk-Pascoal/followup-industrial) | Dashboard para acompanhamento de pedidos, atrasos, criticidade, fornecedores e risco operacional | Python, Streamlit, Pandas |
 | [Sinop Agro-GIS](https://github.com/Jk-Pascoal/sinop-agro-gis) | Análise territorial de uso do solo entre 2000 e 2024, integrando dados geoespaciais, agricultura e logística | GeoPandas, QGIS, Plotly, Folium |
